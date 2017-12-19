@@ -71,4 +71,4 @@
 </table>
 </div>
 
-### **[Datasheet Download]**(http://www.roundsolutions.com/media/pdf/TER-SC-HAUPT_Datesheet%20SenseCeiver%20v1.07.pdf)
+[Datasheet Download](http://www.roundsolutions.com/media/pdf/TER-SC-HAUPT_Datesheet%20SenseCeiver%20v1.07.pdf)
