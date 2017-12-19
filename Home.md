@@ -4,9 +4,14 @@
 
 The new SenseCeiver developed and produced by Round Solutions transmits your data over the 4G mobile network. It allows sending data wirelessly from any sensor in real-time. The SenseCeiver is ideal for industrial sensor applications such as pressure, level, gas detection, temperature, limit, distance sensors, position switches, speed monitoring, or measuring vibration sensors.
  
-## Your benefits
- 
+## Benefits and features
+
+* Simple start and configuration
+* Energy-efficient components
+* Integrated Sim card for best network access
+* Read and measure vlaues/data with the IoT Cloud 
+
 The SenseCeiver is available in different versions and ensures easy connectivity. It has two 4-20 mA electrically isolated current inputs as well as two I / O interfaces for binary industrial sensors. In addition, the UART interface allows connecting it to your device. Additionally, your SenseCeiver can be equipped with additional functions such as GPS / Glonass, WiFi, Bluetooth ....if requested.
 
-The following links will give you more information about how to use the SenseCeiver for your application:
+### The following links will give you more information about how to use the SenseCeiver for your application:
 http://www.roundsolutions.com/en/senseceiver/ 
