@@ -1,91 +1,71 @@
-<div style="text-align: justify;" align="left">&nbsp;</div>
+<div style="text-align: justify;" align="left"><span>&nbsp;</span></div>
 <div style="text-align: justify;" align="left">&nbsp;</div>
 <div style="text-align: justify;" align="left">
 <table style="border-color: #eaeff1; border-width: 1px; background-color: #eaeff1; border-style: solid;" cellspacing="0" align="center">
 <tbody>
 <tr>
-<td class="property">Kategorie</td>
-<td>PCB</td>
+<td class="property"><span style="font-size: small;">Product type</span></td>
+<td><span style="font-size: small;">Terminal/PCB</span></td>
 </tr>
 <tr>
-<td class="property">Produktfamilie</td>
-<td>Pico Senso Tracker</td>
+<td class="property"><span style="font-size: small;">Available for</span></td>
+<td><span style="font-size: small;">AFRICA, APAC, AUSTRALIA, EMEA, LATIN AMERICA, NORTH AMERICA, RUSSIA</span></td>
 </tr>
 <tr>
-<td class="property">Verf&uuml;gbar f&uuml;r</td>
-<td>AFRICA, APAC, AUSTRALIA, EMEA, LATIN AMERICA, NORTH AMERICA, RUSSIA</td>
+<td class="property"><span style="font-size: small;">Voltage Supply</span></td>
+<td><span style="font-size: small;">5-28V</span></td>
 </tr>
 <tr>
-<td class="property">Spannungsversorgung</td>
-<td>3.7V</td>
+<td class="property"><span style="font-size: small;">Housing</span></td>
+<td><span style="font-size: small;">Yes</span></td>
 </tr>
 <tr>
-<td class="property">Geh&auml;use</td>
-<td>ohne Geh&auml;use</td>
+<td class="property"><span style="font-size: small;">Modules</span></td>
+<td><span style="font-size: small;">GE910-QUD, HE910-EUD, HE910-G, LE910-EU-V2</span></td>
 </tr>
 <tr>
-<td class="property">Modul</td>
-<td>GE866-QUAD, SE868K3-AL</td>
+<td class="property"><span style="font-size: small;">Wireless Technologies</span></td>
+<td><span style="font-size: small;">2G, 3G, 4G, Fallback 2G/3G, GPRS, GPS </span></td>
 </tr>
 <tr>
-<td class="property">Drahtlose Technologien</td>
-<td>2G, Beidou, Galileo E1, GLONASS, GPS</td>
+<td class="property"><span style="font-size: small;">Frequency Bands(MHz)</span></td>
+<td><span style="font-size: small;">1800, 2100, 2600, 800, 900</span></td>
 </tr>
 <tr>
-<td class="property">Frequenzb&auml;nder (MHz)</td>
-<td>1800, 1900, 2100, 850, 900</td>
+<td class="property"><span style="font-size: small;">Height (mm)</span></td>
+<td><span style="font-size: small;">27</span></td>
 </tr>
 <tr>
-<td class="property">H&ouml;he (mm)</td>
-<td>10</td>
+<td class="property"><span style="font-size: small;">Dimension (mm)</span></td>
+<td><span style="font-size: small;">75 x 50<br /></span></td>
 </tr>
 <tr>
-<td class="property">Ma&szlig;e (mm)</td>
-<td>30,8 x 23,6</td>
+<td class="property"><span style="font-size: small;">Microcontroller</span></td>
+<td><span style="font-size: small;">PIC18LF46K22 </span></td>
 </tr>
 <tr>
-<td class="property">Mikrokontroller</td>
-<td>PIC18F46K22</td>
+<td class="property"><span style="font-size: small;">Interfaces</span></td>
+<td><span style="font-size: small;">4-20mA , Analog Input, Digital Input, Digital Outputs, SIM Card Holder, UART, USB </span></td>
 </tr>
 <tr>
-<td class="property">Schnittstellen</td>
-<td>U.FL, USB micro B</td>
+<td class="property"><span style="font-size: small;">Script</span></td>
+<td><span style="font-size: small;">C, Python</span></td>
 </tr>
 <tr>
-<td class="property">Script</td>
-<td>Python</td>
+<td class="property"><span style="font-size: small;">Memory</span></td>
+<td><span style="font-size: small;">1MB Flash, 1MB RAM</span></td>
 </tr>
 <tr>
-<td class="property">Speicher</td>
-<td>32KB EEPROM</td>
+<td class="property"><span style="font-size: small;">Download</span></td>
+<td><span style="font-size: small;">Downlink: 150Kbps, Uplink: 50Kbps</span></td>
 </tr>
 <tr>
-<td class="property">Download</td>
-<td>GPRS Downlink: 80Kbps, GPRS Uplink: 40Kbps</td>
+<td class="property"><span style="font-size: small;">Antenna Connectors</span></td>
+<td><span style="font-size: small;">internal U.fl</span></td>
 </tr>
 <tr>
-<td class="property">GPS Sensibilit&auml;t</td>
-<td>-163dBm</td>
-</tr>
-<tr>
-<td class="property">GPS Positionsgenauigkeit</td>
-<td>&lt;2.5m</td>
-</tr>
-<tr>
-<td class="property">GPS Kanal</td>
-<td>1575,42</td>
-</tr>
-<tr>
-<td class="property">Cellular Antennenanschl&uuml;sse</td>
-<td>U.fl</td>
-</tr>
-<tr>
-<td class="property">GPS Antennenanschl&uuml;sse</td>
-<td>On-Board</td>
-</tr>
-<tr>
-<td class="property">Betriebstemperatur</td>
-<td>-40&deg;C to +85&deg;C</td>
+<td class="property"><span style="font-size: small;">Operating Temperature</span></td>
+<td><span style="font-size: small;">-40&deg;C to +85&deg;C</span></td>
 </tr>
 </tbody>
 </table>
