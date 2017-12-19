@@ -13,5 +13,6 @@ The new SenseCeiver developed and produced by Round Solutions transmits your dat
 
 The SenseCeiver is available in different versions and ensures easy connectivity. It has two 4-20 mA electrically isolated current inputs as well as two I / O interfaces for binary industrial sensors. In addition, the UART interface allows connecting it to your device. Additionally, your SenseCeiver can be equipped with additional functions such as GPS / Glonass, WiFi, Bluetooth ....if requested.
 
-### The following links will give you more information about how to use the SenseCeiver for your application:
+### How can the SenseCeiver be used for your application?
+Visit the following link to learn more about the SenseCeiver:
 http://www.roundsolutions.com/en/senseceiver/ 
